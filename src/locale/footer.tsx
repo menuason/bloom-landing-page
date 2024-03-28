@@ -20,7 +20,7 @@ const FooterTranslation = {
       catalogue: "Каталог",
       packaging: "Упаковка",
       aboutUs: "О Нас",
-      contact: "Контакт",
+      contact: "Контакты",
     },
     contactInfo: {
       information: "Информация",

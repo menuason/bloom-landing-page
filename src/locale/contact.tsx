@@ -27,7 +27,7 @@ const ContactUsPageTranslation = {
     contact: {
       title: "Связаться с нами",
       nav1: "Главная",
-      nav2: "Контакт",
+      nav2: "Контакты",
     },
     mainContent: {
       title: "Свяжитесь с Bloom House",
