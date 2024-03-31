@@ -282,8 +282,8 @@ export const catalogueFlowers: CatalogueFlower[] = [
   {
     image: "../../catalogue-page-photos/catalogue-flowers/Argos.png",
     name: "Argos",
-    color: "By HilverdaFlorist",
-    brand: "By Schreurs",
+    color: "Pink",
+    brand: "By HilverdaFlorist",
     size: "12.5-13 cm",
     id: "1dmb",
   },

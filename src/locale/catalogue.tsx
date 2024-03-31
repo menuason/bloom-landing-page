@@ -7,7 +7,7 @@ const CataloguePageTranslation = {
     },
     filterHeader: {
       showing: "Showing",
-      items: "Items",
+      items: "Gerberas",
     },
     previewItems: {
       name: "Name",
@@ -40,7 +40,7 @@ const CataloguePageTranslation = {
     },
     filterHeader: {
       showing: "Показано",
-      items: "Элементa",
+      items: "Герберы",
     },
     previewItems: {
       name: "Имя",
@@ -73,7 +73,7 @@ const CataloguePageTranslation = {
     },
     filterHeader: {
       showing: "Ցուցադրված է",
-      items: "Տարրեր",
+      items: "Հերբերա",
     },
     previewItems: {
       name: "Անուն",
