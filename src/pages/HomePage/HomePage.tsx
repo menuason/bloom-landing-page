@@ -58,7 +58,7 @@ const HomePage = () => {
             >
               <source
                 src={
-                  "https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Bloom%20House%20Opening.mp4?alt=media&token=74c31a52-72ed-4127-a91a-df623ea480ed"
+                  "https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Bloom%20House%20Opening.mp4?alt=media&token=d70e679a-f0e5-436c-8971-098095060a54"
                 }
                 type="video/mp4"
               />
@@ -79,7 +79,8 @@ const HomePage = () => {
               >
                 <source
                   src={
-                    "https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Bloom%20House%20New.mp4?alt=media&token=89bfde67-5868-48fd-b593-e415a571cf5a"}
+                    "https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Bloom%20House%20Opening.mp4?alt=media&token=d70e679a-f0e5-436c-8971-098095060a54"
+                  }
                   type="video/mp4"
                 />
                 {t("homePage.videoNotSupported")}

@@ -39,7 +39,7 @@ export const PackagingFullScreenVideo: FC<PropsWithChildren> = ({ children }) =>
 
           <div className="bg-black bg-opacity-75 absolute inset-0"></div>
           <video
-            src={'https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Bloom%20House%20Video.mp4?alt=media&token=0b7feb1f-d683-4606-9f15-09f1615fe651'}
+            src={'https://firebasestorage.googleapis.com/v0/b/bloom-test-ec336.appspot.com/o/Pack%20version%202.mp4?alt=media&token=049d3827-a05c-4e82-8888-c51a8903b6b6'}
             autoPlay={true}
             loop
             muted
