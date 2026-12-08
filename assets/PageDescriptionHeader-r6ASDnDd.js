@@ -1,0 +1,5 @@
+import{u as x,j as e,i as n,f as l}from"./index-VuOSZN8K.js";const o=({image:a,title:i,navOne:s,navTwo:r,navTwoLink:t})=>{const{t:c}=x();return e.jsx("div",{className:"pt-20",children:e.jsxs("div",{className:"relative",children:[e.jsx("img",{src:a,alt:"Bloom House",className:"w-full lg:h-full xs:h-[102px]"}),e.jsxs("div",{className:`absolute inset-0 p-0 m-0 w-fit h-fit text-center text-white flex flex-col m-auto
+         lg:gap-2 md:gap-1 xs:gap-1
+       `,children:[e.jsx("h2",{className:`font-medium capitalize
+            lg:text-4xl lg:mt-6 md:mt-5 md:text-xl xs:text-[22px]
+         `,children:i}),e.jsxs("div",{className:"flex items-center gap-3 justify-center font-light",children:[e.jsx("a",{href:`/home/${n.language}`,children:e.jsx("p",{className:"cursor-pointer hover:text-[#C0C0C0]",children:c("systemPage.system.nav1")})}),e.jsx(l,{color:"white",width:8,height:12}),t?e.jsxs(e.Fragment,{children:[e.jsx("a",{href:`${t}`,children:e.jsx("p",{className:"cursor-pointer hover:text-[#C0C0C0]",children:s})}),e.jsx(l,{color:"white",width:8,height:12}),r]}):e.jsx("span",{children:s})]})]})]})})};export{o as P};

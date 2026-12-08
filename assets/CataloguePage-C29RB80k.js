@@ -1,0 +1,1 @@
+import{u as t,j as a,F as o}from"./index-VuOSZN8K.js";import{P as s}from"./PageDescriptionHeader-r6ASDnDd.js";const r=()=>{const{t:e}=t();return a.jsxs(a.Fragment,{children:[a.jsx(s,{image:"../../catalogue-page-photos/catalogue.png",title:e("cataloguePage.catalogue.title"),navOne:e("cataloguePage.catalogue.nav2")}),a.jsx(o,{})]})};export{r as default};
